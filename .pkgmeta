@@ -1,0 +1,11 @@
+package-as: Olegverso_Olegverso
+
+required-dependencies:
+  - olegverso
+
+ignore:
+  - ids.json
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown

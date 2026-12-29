@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Olegverso: Olegverso
+## Notes: Memes and sound effects for Olegverso, in Portuguese. Strong language.
+## Notes-ptBR: Memes e efeitos sonoros para o Olegverso. Tem palavrão.
+## Version: 1.0.0
+## Author: Oleg (assantech.com.br)
+## Category: Assan
+## IconTexture: Interface\AddOns\Olegverso\Art\Icon.tga
+## Dependencies: Olegverso
+
+Pack.lua

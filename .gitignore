@@ -1,0 +1,6 @@
+*.zip
+# Só para gerar o pacote, ficam no computador.
+/Originais/
+/Repetidos/
+/Fora do pacote/
+/renomeados.json
