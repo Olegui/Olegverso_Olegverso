@@ -4,6 +4,7 @@ required-dependencies:
   - olegverso
 
 ignore:
+  - media
   - ids.json
 
 manual-changelog:
