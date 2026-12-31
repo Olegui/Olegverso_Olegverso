@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Áudio "Aeromoça" removido.
+
 ## 1.0.1
 
 - Nomes e grupos corrigidos. Os áudios são os mesmos, e os favoritos continuam valendo.

@@ -123,7 +123,6 @@ Olegverso.RegisterPack("olegverso", "Olegverso", "Interface\\AddOns\\Olegverso_O
   { "memes-a-pia-ta-cheia-de-louca", "Outros", "A pia tá cheia de louça", 8.0 },
   { "xingamentos-abre-essa-porta-caraio", "Outros", "Abre essa porta caraio", 2.6 },
   { "memes-adminisnatro", "Outros", "Adminisnatro", 10.5 },
-  { "memes-aeromoca", "Outros", "Aeromoça", 14.5 },
   { "reacoes-ai-pai-para", "Outros", "Ai pai para", 3.4 },
   { "reacoes-ai-que-nojo", "Outros", "Ai que nojo", 1.2 },
   { "safadeza-amando-pra-aralho", "Outros", "Amando pra aralho", 2.2 },
